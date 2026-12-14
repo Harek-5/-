@@ -1,5 +1,3 @@
-C:\Users\autob\source\repos\Учебная практика\Учебная практика\bin\Debug\DbAdmin.mdf
-C:\Users\autob\source\repos\Учебная практика\Учебная практика\bin\Debug\DbAdmin_log.ldf
 C:\Users\autob\source\repos\Учебная практика\Учебная практика\bin\Debug\Учебная практика.exe.config
 C:\Users\autob\source\repos\Учебная практика\Учебная практика\bin\Debug\Учебная практика.exe
 C:\Users\autob\source\repos\Учебная практика\Учебная практика\bin\Debug\Учебная практика.pdb
@@ -91,3 +89,5 @@ C:\Users\autob\source\repos\Учебная практика\Учебная пр�
 C:\Users\autob\source\repos\Учебная практика\Учебная практика\obj\Debug\_______ .19DFC000.Up2Date
 C:\Users\autob\source\repos\Учебная практика\Учебная практика\obj\Debug\Учебная практика.exe
 C:\Users\autob\source\repos\Учебная практика\Учебная практика\obj\Debug\Учебная практика.pdb
+C:\Users\autob\source\repos\Учебная практика\Учебная практика\bin\Debug\DbAdmin.mdf
+C:\Users\autob\source\repos\Учебная практика\Учебная практика\bin\Debug\DbAdmin_log.ldf

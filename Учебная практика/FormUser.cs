@@ -40,7 +40,7 @@ namespace Учебная_практика
                 return;
             }
 
-            // Проверяет дату, чтобы клиент не поставил отзыв на будущую дату
+            // Проверяет дату, чтобы клиент не поставил отзыв на будущее число
             if (dateTimePicker1.Value.Date > DateTime.Today)
             {
                 MessageBox.Show("Нельзя оставить отзыв на будущую дату!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -54,7 +54,7 @@ namespace Учебная_практика
                 return;
             }
 
-            // Если категория не найдена, то показывает ошибку и сохранить соответственно невозможно
+            // Если категория не найдена, то показывает ошибку и сохранить соответственно !невозможно!
             int categoryId = GetCategoryId(comboBoxCategory.Text);
             if (categoryId == -1)
             {
@@ -106,11 +106,12 @@ namespace Учебная_практика
         // метод, что ищет ID категории по названию
         private int GetCategoryId(string categoryName)
         {
-            string connStr = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\DbAdmin.mdf;Integrated Security=True";
+            string connStr = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\DbAdmin.mdf;Integrated Security=True;Database=DbAdmin";
+
             using (SqlConnection conn = new SqlConnection(connStr))
             {
                 conn.Open();
-                using (SqlCommand cmd = new SqlCommand("SELECT Id FROM Categories WHERE Name = @Name", conn))
+                using (SqlCommand cmd = new SqlCommand("SELECT Id FROM Category WHERE Category = @Name", conn))
                 {
                     cmd.Parameters.AddWithValue("@Name", categoryName);
                     object result = cmd.ExecuteScalar();

@@ -49,7 +49,7 @@
             // 
             this.buttonExit.BackColor = System.Drawing.Color.PeachPuff;
             this.buttonExit.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.buttonExit.Location = new System.Drawing.Point(1023, 31);
+            this.buttonExit.Location = new System.Drawing.Point(1023, 34);
             this.buttonExit.Margin = new System.Windows.Forms.Padding(4);
             this.buttonExit.Name = "buttonExit";
             this.buttonExit.Size = new System.Drawing.Size(129, 45);
@@ -75,13 +75,13 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label1.Location = new System.Drawing.Point(69, 44);
+            this.label1.Font = new System.Drawing.Font("Monotype Corsiva", 18F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label1.Location = new System.Drawing.Point(31, 42);
             this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(237, 32);
+            this.label1.Size = new System.Drawing.Size(639, 37);
             this.label1.TabIndex = 2;
-            this.label1.Text = "Оставьте отзыв";
+            this.label1.Text = "Оставьте свой отзыв о нашем магазине \"ЧайДом\"";
             // 
             // label2
             // 
@@ -177,9 +177,9 @@
             this.comboBoxCategory.FormattingEnabled = true;
             this.comboBoxCategory.Items.AddRange(new object[] {
             "Доставка",
-            "Скорость обслуживания",
+            "Обслуживания",
             "Качество товара",
-            "Компетентность персонала"});
+            "Качество работы сотрудников"});
             this.comboBoxCategory.Location = new System.Drawing.Point(246, 271);
             this.comboBoxCategory.Name = "comboBoxCategory";
             this.comboBoxCategory.Size = new System.Drawing.Size(269, 28);
@@ -217,7 +217,7 @@
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FormUser";
-            this.Text = "FormUser";
+            this.Text = "Панель для отзывов";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
