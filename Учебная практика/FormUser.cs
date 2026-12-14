@@ -119,5 +119,17 @@ namespace Учебная_практика
                 }
             }
         }
+
+        // запрет на цифры
+        private void textBoxName_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            // Разрешает только эти знаки вместе с буквами
+            string allowed = " .,!?-_:;\"'()";
+
+            if (!char.IsLetter(e.KeyChar) && !char.IsControl(e.KeyChar) && allowed.IndexOf(e.KeyChar) < 0)
+            {
+                e.Handled = true;
+            }
+        }
     }
 }
