@@ -29,36 +29,42 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             this.buttonExit2 = new System.Windows.Forms.Button();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.reviewsDataGridView = new System.Windows.Forms.DataGridView();
+            this.reviewsBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.dbAdminDataSet = new Учебная_практика.DbAdminDataSet();
             this.buttonSbros = new System.Windows.Forms.Button();
             this.comboBoxReview = new System.Windows.Forms.ComboBox();
             this.comboBoxCategory = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.labelCategory = new System.Windows.Forms.Label();
+            this.labelAllRating = new System.Windows.Forms.Label();
+            this.dataGridViewAnalitika = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
-            this.dbAdminDataSet = new Учебная_практика.DbAdminDataSet();
-            this.reviewsBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.reviewsTableAdapter = new Учебная_практика.DbAdminDataSetTableAdapters.ReviewsTableAdapter();
             this.tableAdapterManager = new Учебная_практика.DbAdminDataSetTableAdapters.TableAdapterManager();
-            this.reviewsDataGridView = new System.Windows.Forms.DataGridView();
             this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn3 = new System.Windows.Forms.DataGridViewComboBoxColumn();
             this.dataGridViewTextBoxColumn4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.labelAllRating = new System.Windows.Forms.Label();
-            this.labelCategory = new System.Windows.Forms.Label();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
-            this.tabPage2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dbAdminDataSet)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.reviewsBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.reviewsDataGridView)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.reviewsBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dbAdminDataSet)).BeginInit();
+            this.tabPage2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewAnalitika)).BeginInit();
             this.SuspendLayout();
             // 
             // buttonExit2
@@ -97,6 +103,44 @@
             this.tabPage1.Size = new System.Drawing.Size(1150, 616);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "Все отзывы";
+            // 
+            // reviewsDataGridView
+            // 
+            this.reviewsDataGridView.AutoGenerateColumns = false;
+            this.reviewsDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.Gold;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.reviewsDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.reviewsDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.reviewsDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dataGridViewTextBoxColumn1,
+            this.dataGridViewTextBoxColumn2,
+            this.dataGridViewTextBoxColumn3,
+            this.dataGridViewTextBoxColumn4,
+            this.dataGridViewTextBoxColumn5});
+            this.reviewsDataGridView.DataSource = this.reviewsBindingSource;
+            this.reviewsDataGridView.EnableHeadersVisualStyles = false;
+            this.reviewsDataGridView.Location = new System.Drawing.Point(31, 144);
+            this.reviewsDataGridView.Name = "reviewsDataGridView";
+            this.reviewsDataGridView.RowHeadersWidth = 51;
+            this.reviewsDataGridView.RowTemplate.Height = 24;
+            this.reviewsDataGridView.Size = new System.Drawing.Size(1089, 453);
+            this.reviewsDataGridView.TabIndex = 8;
+            // 
+            // reviewsBindingSource
+            // 
+            this.reviewsBindingSource.DataMember = "Reviews";
+            this.reviewsBindingSource.DataSource = this.dbAdminDataSet;
+            // 
+            // dbAdminDataSet
+            // 
+            this.dbAdminDataSet.DataSetName = "DbAdminDataSet";
+            this.dbAdminDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
             // 
             // buttonSbros
             // 
@@ -156,13 +200,41 @@
             this.tabPage2.BackColor = System.Drawing.Color.Peru;
             this.tabPage2.Controls.Add(this.labelCategory);
             this.tabPage2.Controls.Add(this.labelAllRating);
-            this.tabPage2.Controls.Add(this.dataGridView1);
+            this.tabPage2.Controls.Add(this.dataGridViewAnalitika);
             this.tabPage2.Location = new System.Drawing.Point(4, 29);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
             this.tabPage2.Size = new System.Drawing.Size(1150, 616);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "Аналитика";
+            // 
+            // labelCategory
+            // 
+            this.labelCategory.AutoSize = true;
+            this.labelCategory.Location = new System.Drawing.Point(20, 133);
+            this.labelCategory.Name = "labelCategory";
+            this.labelCategory.Size = new System.Drawing.Size(24, 20);
+            this.labelCategory.TabIndex = 2;
+            this.labelCategory.Text = "...";
+            // 
+            // labelAllRating
+            // 
+            this.labelAllRating.AutoSize = true;
+            this.labelAllRating.Location = new System.Drawing.Point(20, 47);
+            this.labelAllRating.Name = "labelAllRating";
+            this.labelAllRating.Size = new System.Drawing.Size(24, 20);
+            this.labelAllRating.TabIndex = 1;
+            this.labelAllRating.Text = "...";
+            // 
+            // dataGridViewAnalitika
+            // 
+            this.dataGridViewAnalitika.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridViewAnalitika.Location = new System.Drawing.Point(24, 223);
+            this.dataGridViewAnalitika.Name = "dataGridViewAnalitika";
+            this.dataGridViewAnalitika.RowHeadersWidth = 51;
+            this.dataGridViewAnalitika.RowTemplate.Height = 24;
+            this.dataGridViewAnalitika.Size = new System.Drawing.Size(1105, 374);
+            this.dataGridViewAnalitika.TabIndex = 0;
             // 
             // label1
             // 
@@ -173,16 +245,6 @@
             this.label1.Size = new System.Drawing.Size(422, 34);
             this.label1.TabIndex = 3;
             this.label1.Text = "Панель администратора \"ЧайМир\"";
-            // 
-            // dbAdminDataSet
-            // 
-            this.dbAdminDataSet.DataSetName = "DbAdminDataSet";
-            this.dbAdminDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
-            // 
-            // reviewsBindingSource
-            // 
-            this.reviewsBindingSource.DataMember = "Reviews";
-            this.reviewsBindingSource.DataSource = this.dbAdminDataSet;
             // 
             // reviewsTableAdapter
             // 
@@ -195,28 +257,11 @@
             this.tableAdapterManager.ReviewsTableAdapter = this.reviewsTableAdapter;
             this.tableAdapterManager.UpdateOrder = Учебная_практика.DbAdminDataSetTableAdapters.TableAdapterManager.UpdateOrderOption.InsertUpdateDelete;
             // 
-            // reviewsDataGridView
-            // 
-            this.reviewsDataGridView.AutoGenerateColumns = false;
-            this.reviewsDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.reviewsDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.reviewsDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.dataGridViewTextBoxColumn1,
-            this.dataGridViewTextBoxColumn2,
-            this.dataGridViewTextBoxColumn3,
-            this.dataGridViewTextBoxColumn4,
-            this.dataGridViewTextBoxColumn5});
-            this.reviewsDataGridView.DataSource = this.reviewsBindingSource;
-            this.reviewsDataGridView.Location = new System.Drawing.Point(31, 144);
-            this.reviewsDataGridView.Name = "reviewsDataGridView";
-            this.reviewsDataGridView.RowHeadersWidth = 51;
-            this.reviewsDataGridView.RowTemplate.Height = 24;
-            this.reviewsDataGridView.Size = new System.Drawing.Size(1089, 453);
-            this.reviewsDataGridView.TabIndex = 8;
-            // 
             // dataGridViewTextBoxColumn1
             // 
             this.dataGridViewTextBoxColumn1.DataPropertyName = "Author";
+            dataGridViewCellStyle2.BackColor = System.Drawing.SystemColors.Info;
+            this.dataGridViewTextBoxColumn1.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridViewTextBoxColumn1.HeaderText = "Автор";
             this.dataGridViewTextBoxColumn1.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
@@ -224,6 +269,8 @@
             // dataGridViewTextBoxColumn2
             // 
             this.dataGridViewTextBoxColumn2.DataPropertyName = "Date";
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Info;
+            this.dataGridViewTextBoxColumn2.DefaultCellStyle = dataGridViewCellStyle3;
             this.dataGridViewTextBoxColumn2.HeaderText = "Дата";
             this.dataGridViewTextBoxColumn2.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
@@ -232,6 +279,8 @@
             // 
             this.dataGridViewTextBoxColumn3.DataPropertyName = "CategoryId";
             this.dataGridViewTextBoxColumn3.DataSource = this.reviewsBindingSource;
+            dataGridViewCellStyle4.BackColor = System.Drawing.SystemColors.Info;
+            this.dataGridViewTextBoxColumn3.DefaultCellStyle = dataGridViewCellStyle4;
             this.dataGridViewTextBoxColumn3.HeaderText = "Категория";
             this.dataGridViewTextBoxColumn3.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
@@ -241,6 +290,8 @@
             // dataGridViewTextBoxColumn4
             // 
             this.dataGridViewTextBoxColumn4.DataPropertyName = "Rating";
+            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Info;
+            this.dataGridViewTextBoxColumn4.DefaultCellStyle = dataGridViewCellStyle5;
             this.dataGridViewTextBoxColumn4.HeaderText = "Оценка";
             this.dataGridViewTextBoxColumn4.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
@@ -248,37 +299,11 @@
             // dataGridViewTextBoxColumn5
             // 
             this.dataGridViewTextBoxColumn5.DataPropertyName = "Text";
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.Info;
+            this.dataGridViewTextBoxColumn5.DefaultCellStyle = dataGridViewCellStyle6;
             this.dataGridViewTextBoxColumn5.HeaderText = "Отзыв";
             this.dataGridViewTextBoxColumn5.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn5.Name = "dataGridViewTextBoxColumn5";
-            // 
-            // dataGridView1
-            // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(24, 223);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(1105, 374);
-            this.dataGridView1.TabIndex = 0;
-            // 
-            // labelAllRating
-            // 
-            this.labelAllRating.AutoSize = true;
-            this.labelAllRating.Location = new System.Drawing.Point(20, 47);
-            this.labelAllRating.Name = "labelAllRating";
-            this.labelAllRating.Size = new System.Drawing.Size(24, 20);
-            this.labelAllRating.TabIndex = 1;
-            this.labelAllRating.Text = "...";
-            // 
-            // labelCategory
-            // 
-            this.labelCategory.AutoSize = true;
-            this.labelCategory.Location = new System.Drawing.Point(20, 133);
-            this.labelCategory.Name = "labelCategory";
-            this.labelCategory.Size = new System.Drawing.Size(24, 20);
-            this.labelCategory.TabIndex = 2;
-            this.labelCategory.Text = "...";
             // 
             // FormAdmin
             // 
@@ -297,12 +322,12 @@
             this.tabControl1.ResumeLayout(false);
             this.tabPage1.ResumeLayout(false);
             this.tabPage1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.reviewsDataGridView)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.reviewsBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dbAdminDataSet)).EndInit();
             this.tabPage2.ResumeLayout(false);
             this.tabPage2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dbAdminDataSet)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.reviewsBindingSource)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.reviewsDataGridView)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridViewAnalitika)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -324,13 +349,13 @@
         private DbAdminDataSetTableAdapters.ReviewsTableAdapter reviewsTableAdapter;
         private DbAdminDataSetTableAdapters.TableAdapterManager tableAdapterManager;
         private System.Windows.Forms.DataGridView reviewsDataGridView;
+        private System.Windows.Forms.Label labelCategory;
+        private System.Windows.Forms.Label labelAllRating;
+        private System.Windows.Forms.DataGridView dataGridViewAnalitika;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn1;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn2;
         private System.Windows.Forms.DataGridViewComboBoxColumn dataGridViewTextBoxColumn3;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn4;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn5;
-        private System.Windows.Forms.Label labelCategory;
-        private System.Windows.Forms.Label labelAllRating;
-        private System.Windows.Forms.DataGridView dataGridView1;
     }
 }
